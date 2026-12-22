@@ -6,7 +6,8 @@
 [![MongoDB](https://img.shields.io/badge/mongodb-4.4+-47A248?logo=mongodb&logoColor=white)](https://www.mongodb.com/)
 
 Synapse is a full-stack social media application inspired by Instagram. It includes profiles, photo posts, interactions, direct messages, real-time presence, and a responsive light/dark interface.
-
+## Projects Demo Video 
+Link - https://drive.google.com/file/d/13Y-sgTmrW6JYLf7F4e7BpZuhYEVrNfGj/view?usp=sharing
 ## Features
 
 - User registration and login with JWT authentication
